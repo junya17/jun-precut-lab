@@ -1,0 +1,14 @@
+# Local data & secrets
+.env
+.env.*
+*.pem
+*.key
+*.p12
+*.pfx
+*.log
+.DS_Store
+node_modules/
+coverage/
+.openai/
+.codex/
+# dist/ contains the handwritten application source; intentionally tracked.

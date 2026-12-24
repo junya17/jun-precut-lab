@@ -1,0 +1,16 @@
+<!doctype html>
+<html lang="ja"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover"><meta name="theme-color" content="#172c32"><title>jun-precut-lab｜現場プレカット</title><meta name="description" content="大工・職人向け 現場の寸法計算と材料拾い出し"><link rel="stylesheet" href="style.css"></head>
+<body><div class="app">
+<aside class="sidebar">
+<div class="brand"><div class="logo"><svg viewBox="0 0 40 40" aria-hidden="true"><path d="M8 30V10h21l-5 5H13v15zM17 30V19h14L20 30z" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linejoin="round"/><path d="M8 14h5M8 20h3M8 26h5" stroke="currentColor" stroke-width="1.5"/></svg></div><div><strong>jun-precut<span>-lab</span></strong><small>現場プレカット</small></div></div>
+<div class="nav-title">加工・拾い出し</div>
+<nav id="nav" aria-label="計算ツール"></nav>
+<div class="sidebar-bottom"><button class="saved-nav" id="savedNav"><span class="nav-symbol">▤</span> 保存した計算 <span id="savedCount">0</span></button><div class="version">JUN WORKSHOP <span>v0.5</span></div></div>
+</aside>
+<main><header class="top"><div class="crumb">現場ツール <span>/</span> <b id="crumb">間柱・下地</b></div><div class="local"><i></i> 端末内で計算</div></header>
+<section class="intro"><div><div class="eyebrow">FIELD CALCULATOR</div><h1 id="heading">間柱・下地の割り付け</h1><p id="subheading">壁の寸法から部材の本数と墨付け位置を求めます。</p></div><button class="secondary reset" id="reset">初期値に戻す</button></section>
+<div id="workspace"></div>
+<footer><span>寸法単位：mm</span><span>加工前に図面・現物・施工条件を必ず確認してください。</span></footer>
+</main></div><div id="toast" role="status" aria-live="polite"></div>
+<script src="calc.js"></script><script src="house.js"></script><script src="house-view.js"></script><script src="winder-drawing.js"></script><script src="app.js" defer></script>
+</body></html>

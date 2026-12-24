@@ -1,0 +1,11 @@
+{
+  "name": "jun-precut-lab",
+  "version": "0.5.0",
+  "private": true,
+  "description": "Experimental browser-based parametric precut and construction planning for residential carpentry",
+  "scripts": {
+    "test": "node test.cjs && node test-house.cjs && node test-allowance.cjs",
+    "check": "node --check dist/app.js && node --check dist/calc.js && node --check dist/house.js && node --check dist/house-view.js && node --check dist/winder-drawing.js"
+  },
+  "engines": { "node": ">=22" }
+}
